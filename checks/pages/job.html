@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><title>Product Designer at Made-up Labs</title><h1>Product Designer</h1><p>Made-up Labs · Bengaluru</p><h2>About the job</h2><p>You will design flows for a made-up product. Figma needed.</p>
+<form id="f" onsubmit="event.preventDefault();sent.textContent='SENT '+JSON.stringify([...new FormData(f)].map(([k,v])=>[k,v.name??v]))">
+<label>Full name <input name="name" required></label><label>Notice period <select name="notice"><option>Choose</option><option>30 days</option><option>60 days</option></select></label>
+<label><input type="checkbox" name="remote"> Open to remote</label><label>PAN number <input name="pan"></label>
+<label>Why you? <textarea name="why"></textarea></label><label>Resume <input type="file" name="cv"></label><button>Submit application</button></form><p id="sent">NOT-SENT</p>
